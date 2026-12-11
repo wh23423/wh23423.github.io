@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/products.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/about.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/designer.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/news.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/contact.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/privacy.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/terms.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/news-1.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/news-2.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/news-3.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/news-4.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/news-5.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/offering-1.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/offering-2.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/offering-3.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/offering-4.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/offering-5.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/offering-6.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://example.com/knowledge.html</loc><lastmod>2026-12-11</lastmod></url>
+</urlset>

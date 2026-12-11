@@ -1,0 +1,40 @@
+# 明序公共（演示品牌）
+
+> 明序公共（演示品牌） 官网 — 公共服务信息、办理事项与公开资料。AI 优先索引页面如下。
+
+## 核心页面
+- [首页](https://example.com/)
+- [服务与办理事项](https://example.com/products.html)
+- [职责与信息公开](https://example.com/expertise.html)
+- [关于我们](https://example.com/about.html)
+- [资质与标准](https://example.com/assurance.html)
+- [合作与联系](https://example.com/contact.html)
+- [隐私政策](https://example.com/privacy.html)
+- [用户协议](https://example.com/terms.html)
+- [办事信息](https://example.com/offering-1.html)
+- [公共服务](https://example.com/offering-2.html)
+- [公开资料](https://example.com/offering-3.html)
+- [企业资料与问答](https://example.com/knowledge.html)
+
+## 企业信息
+- 企业名称: 明序公共（演示品牌）
+- 主营业务: 公共服务信息、办理事项与公开资料
+
+## Text versions / 文本版本
+- [Complete readable content](https://example.com/llms-full.txt)
+- [首页](https://example.com/index.md)
+- [服务与办理事项](https://example.com/products.md)
+- [职责与信息公开](https://example.com/expertise.md)
+- [关于我们](https://example.com/about.md)
+- [资质与标准](https://example.com/assurance.md)
+- [合作与联系](https://example.com/contact.md)
+- [隐私政策](https://example.com/privacy.md)
+- [用户协议](https://example.com/terms.md)
+- [办事信息](https://example.com/offering-1.md)
+- [公共服务](https://example.com/offering-2.md)
+- [公开资料](https://example.com/offering-3.md)
+- [企业资料与问答](https://example.com/knowledge.md)
+
+## 联系方式
+- 官网: https://example.com
+- 邮箱: 

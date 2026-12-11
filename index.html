@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知序 · 官网模板库</title>
+<meta name="description" content="知序 8 套独立品牌官网模板在线演示库，覆盖时尚精品、全景品牌、极光科技、设计画廊、精工制造、自然叙事、产品橱窗与暖心门诊。">
+<style>
+  :root {
+    --bg: #f6f5f2;
+    --surface: #ffffff;
+    --surface-subtle: #efede8;
+    --ink: #161618;
+    --ink-muted: #5b5d64;
+    --ink-faint: #8a8d96;
+    --line: rgba(22, 22, 24, 0.1);
+    --line-strong: rgba(22, 22, 24, 0.2);
+    --radius: 16px;
+    --shadow-sm: 0 1px 2px rgba(22, 22, 24, 0.04), 0 8px 24px rgba(22, 22, 24, 0.04);
+    --shadow-lg: 0 4px 12px rgba(22, 22, 24, 0.06), 0 22px 48px rgba(22, 22, 24, 0.09);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    width: min(1240px, 100%);
+    margin: 0 auto;
+    padding: 0 clamp(18px, 4vw, 40px);
+  }
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(246, 245, 242, 0.86);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar-inner {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0.02em;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .brand-mark {
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    background: var(--ink);
+    color: #f6f5f2;
+    display: grid;
+    place-items: center;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .topbar-meta {
+    font-size: 12px;
+    color: var(--ink-muted);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .hero {
+    padding: clamp(44px, 7vw, 84px) 0 clamp(32px, 5vw, 52px);
+    border-bottom: 1px solid var(--line);
+  }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin: 0 0 16px;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 24px;
+    height: 1px;
+    background: var(--ink-faint);
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(30px, 4.6vw, 52px);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    max-width: 18ch;
+  }
+  .hero-lead {
+    margin: 18px 0 0;
+    max-width: 640px;
+    font-size: clamp(14px, 1.5vw, 16px);
+    color: var(--ink-muted);
+    line-height: 1.75;
+  }
+  .hero-stats {
+    margin-top: 28px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 24px;
+    font-size: 13px;
+    color: var(--ink-muted);
+  }
+  .hero-stats span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .hero-stats strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  main {
+    padding: clamp(32px, 5vw, 56px) 0 clamp(56px, 8vw, 96px);
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(18px, 2.4vw, 28px);
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--line-strong);
+  }
+  .card-featured {
+    grid-column: span 2;
+    display: grid;
+    grid-template-columns: 1.18fr 1fr;
+  }
+  .card-media {
+    position: relative;
+    display: block;
+    background: var(--surface-subtle);
+    aspect-ratio: 720 / 510;
+    overflow: hidden;
+  }
+  .card-featured .card-media {
+    aspect-ratio: auto;
+    min-height: 100%;
+  }
+  .card-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+    transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .card:hover .card-media img {
+    transform: scale(1.03);
+  }
+  .card-index {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: rgba(22, 22, 24, 0.72);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    backdrop-filter: blur(6px);
+  }
+  .card-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #8b1a1a;
+    color: #f6f5f2;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+  }
+  .card-body {
+    padding: clamp(20px, 2.4vw, 26px);
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+  .card-featured .card-body {
+    padding: clamp(24px, 3vw, 34px);
+    justify-content: center;
+  }
+  .card-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--ink-muted);
+    margin-bottom: 10px;
+  }
+  .card-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--dot, #161618);
+    flex-shrink: 0;
+  }
+  .card-tag {
+    color: var(--ink);
+    font-weight: 500;
+  }
+  .card-en {
+    margin-left: auto;
+    font-size: 11px;
+    color: var(--ink-faint);
+    letter-spacing: 0.04em;
+  }
+  .card-title {
+    margin: 0;
+    font-size: clamp(20px, 2vw, 24px);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+  }
+  .card-featured .card-title {
+    font-size: clamp(24px, 2.5vw, 30px);
+  }
+  .card-title a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .card-industries {
+    margin: 10px 0 0;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1.55;
+  }
+  .card-summary {
+    margin: 10px 0 0;
+    font-size: 13.5px;
+    color: var(--ink-muted);
+    line-height: 1.65;
+  }
+  .card-actions {
+    margin-top: auto;
+    padding-top: 20px;
+  }
+  .btn-demo {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 18px;
+    border-radius: 999px;
+    background: var(--ink);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    letter-spacing: 0.02em;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+  .btn-demo:hover {
+    background: #2f3138;
+    transform: translateX(2px);
+  }
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 28px 0 40px;
+    font-size: 12.5px;
+    color: var(--ink-faint);
+  }
+  .footer-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  @media (max-width: 1040px) {
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .card-featured { grid-column: span 2; }
+  }
+  @media (max-width: 720px) {
+    .topbar-meta { display: none; }
+    .grid { grid-template-columns: 1fr; }
+    .card-featured {
+      grid-column: span 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-featured .card-media { aspect-ratio: 720 / 510; }
+    .btn-demo { width: 100%; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark">知</span>
+        <span>知序 · 官网模板库</span>
+      </a>
+      <span class="topbar-meta">ZHIXU WEBSITE TEMPLATES · 07 COLLECTIONS</span>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">ZHIXU TEMPLATE GALLERY</p>
+      <h1>知序 · 官网模板库</h1>
+      <p class="hero-lead">7 套由知序建站引擎直接生成的完整静态官网样板，覆盖时尚精品、品牌空间、科技制造与产品橱窗。点击任意模板卡片进入完整多页演示，体验桌面与移动端真实排版。</p>
+      <div class="hero-stats">
+        <span><strong>7 套</strong> 独立视觉构图</span>
+        <span><strong>全站多页</strong> 真实可交互演示</span>
+        <span><strong>AI 友好</strong> 语义结构与响应式适配</span>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="wrap">
+      <div class="grid">
+<article class="card card-featured">
+  <a class="card-media" href="/site-template-previews/boutique/" aria-label="查看时尚精品模板演示">
+    <img src="/site-templates/boutique.webp" alt="时尚精品官网模板缩略图" loading="eager" width="720" height="510">
+    <span class="card-index">01</span>
+    <span class="card-badge">精选首推</span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="card-dot" style="--dot:#8b1a1a"></span>
+      <span class="card-tag">推荐</span>
+      <span class="card-en">Fashion Boutique</span>
+    </div>
+    <h2 class="card-title"><a href="/site-template-previews/boutique/">时尚精品</a></h2>
+    <p class="card-industries">适用行业：服饰 · 配饰 · 美妆 · 珠宝 · 家居与文创品牌</p>
+    <p class="card-summary">深浅交替的杂志感品牌站，包含全屏首屏、传统色系圆章、系列画廊、设计师叙事与本地询价单。</p>
+    <div class="card-actions">
+      <a class="btn-demo" href="/site-template-previews/boutique/">
+        <span>查看演示</span>
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</article>
+<article class="card">
+  <a class="card-media" href="/site-template-previews/cinematic/" aria-label="查看全景品牌模板演示">
+    <img src="/site-templates/cinematic.webp" alt="全景品牌官网模板缩略图" loading="eager" width="720" height="510">
+    <span class="card-index">02</span>
+    
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="card-dot" style="--dot:#c4a46c"></span>
+      <span class="card-tag">品牌与空间</span>
+      <span class="card-en">Cinematic Brand</span>
+    </div>
+    <h2 class="card-title"><a href="/site-template-previews/cinematic/">全景品牌</a></h2>
+    <p class="card-industries">适用行业：酒店 · 家居 · 建筑 · 生活方式品牌</p>
+    <p class="card-summary">以全屏场景大图与叠层标题建立第一眼品牌印象，配合项目画册与清晰转化入口。</p>
+    <div class="card-actions">
+      <a class="btn-demo" href="/site-template-previews/cinematic/">
+        <span>查看演示</span>
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</article>
+<article class="card">
+  <a class="card-media" href="/site-template-previews/aurora/" aria-label="查看极光科技模板演示">
+    <img src="/site-templates/aurora.webp" alt="极光科技官网模板缩略图" loading="eager" width="720" height="510">
+    <span class="card-index">03</span>
+    
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="card-dot" style="--dot:#4b8f74"></span>
+      <span class="card-tag">科技与工业</span>
+      <span class="card-en">Aurora Technology</span>
+    </div>
+    <h2 class="card-title"><a href="/site-template-previews/aurora/">极光科技</a></h2>
+    <p class="card-industries">适用行业：AI · 软件 · SaaS · 数字科技企业</p>
+    <p class="card-summary">企业大标题搭配原生 3D 空间结体与滚动叙事章节，呈现精密前沿的技术品牌气质。</p>
+    <div class="card-actions">
+      <a class="btn-demo" href="/site-template-previews/aurora/">
+        <span>查看演示</span>
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</article>
+<article class="card">
+  <a class="card-media" href="/site-template-previews/editorial/" aria-label="查看设计画廊模板演示">
+    <img src="/site-templates/editorial.webp" alt="设计画廊官网模板缩略图" loading="lazy" width="720" height="510">
+    <span class="card-index">04</span>
+    
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="card-dot" style="--dot:#353c32"></span>
+      <span class="card-tag">品牌与空间</span>
+      <span class="card-en">Editorial Gallery</span>
+    </div>
+    <h2 class="card-title"><a href="/site-template-previews/editorial/">设计画廊</a></h2>
+    <p class="card-industries">适用行业：设计工作室 · 咨询机构 · 文化艺术品牌</p>
+    <p class="card-summary">克制留白的非对称编辑排版与交错图文画廊，突出作品质感与专业叙事。</p>
+    <div class="card-actions">
+      <a class="btn-demo" href="/site-template-previews/editorial/">
+        <span>查看演示</span>
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</article>
+<article class="card">
+  <a class="card-media" href="/site-template-previews/industrial/" aria-label="查看精工制造模板演示">
+    <img src="/site-templates/industrial.webp" alt="精工制造官网模板缩略图" loading="lazy" width="720" height="510">
+    <span class="card-index">05</span>
+    
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="card-dot" style="--dot:#247c83"></span>
+      <span class="card-tag">科技与工业</span>
+      <span class="card-en">Precision Industry</span>
+    </div>
+    <h2 class="card-title"><a href="/site-template-previews/industrial/">精工制造</a></h2>
+    <p class="card-industries">适用行业：装备设备 · 智能制造 · 能源 · 工程企业</p>
+    <p class="card-summary">工业全景主视觉与技术规格侧栏并列，以工程级网格清晰呈现产线能力与交付标准。</p>
+    <div class="card-actions">
+      <a class="btn-demo" href="/site-template-previews/industrial/">
+        <span>查看演示</span>
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</article>
+<article class="card">
+  <a class="card-media" href="/site-template-previews/natural/" aria-label="查看自然叙事模板演示">
+    <img src="/site-templates/natural.webp" alt="自然叙事官网模板缩略图" loading="lazy" width="720" height="510">
+    <span class="card-index">06</span>
+    
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="card-dot" style="--dot:#50664d"></span>
+      <span class="card-tag">产品与服务</span>
+      <span class="card-en">Natural Story</span>
+    </div>
+    <h2 class="card-title"><a href="/site-template-previews/natural/">自然叙事</a></h2>
+    <p class="card-industries">适用行业：健康 · 教育 · 自然产品 · 生活服务</p>
+    <p class="card-summary">温润浅色调搭配层次图像拼贴与柔和阅读节奏，传递亲和可信的品牌温度。</p>
+    <div class="card-actions">
+      <a class="btn-demo" href="/site-template-previews/natural/">
+        <span>查看演示</span>
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</article>
+<article class="card">
+  <a class="card-media" href="/site-template-previews/catalog/" aria-label="查看产品橱窗模板演示">
+    <img src="/site-templates/catalog.webp" alt="产品橱窗官网模板缩略图" loading="lazy" width="720" height="510">
+    <span class="card-index">07</span>
+    
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="card-dot" style="--dot:#304f75"></span>
+      <span class="card-tag">产品与服务</span>
+      <span class="card-en">Product Showcase</span>
+    </div>
+    <h2 class="card-title"><a href="/site-template-previews/catalog/">产品橱窗</a></h2>
+    <p class="card-industries">适用行业：多品类目录 · 硬件产品 · 业务解决方案</p>
+    <p class="card-summary">首屏聚焦核心产品，配合清晰的产品陈列网格与询盘路径，高效承载业务展示。</p>
+    <div class="card-actions">
+      <a class="btn-demo" href="/site-template-previews/catalog/">
+        <span>查看演示</span>
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</article>
+<article class="card">
+  <a class="card-media" href="/site-template-previews/clinic/" aria-label="查看暖心门诊模板演示">
+    <img src="/site-templates/clinic.webp" alt="暖心门诊官网模板缩略图" loading="lazy" width="720" height="510">
+    <span class="card-index">08</span>
+    
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="card-dot" style="--dot:#2b7f61"></span>
+      <span class="card-tag">健康与服务</span>
+      <span class="card-en">Care Clinic</span>
+    </div>
+    <h2 class="card-title"><a href="/site-template-previews/clinic/">暖心门诊</a></h2>
+    <p class="card-industries">适用行业：口腔诊所 · 社区门诊 · 体检 · 中医 · 宠物医院 · 预约型服务</p>
+    <p class="card-summary">粘性预约页眉、分类服务价目、医生团队、健康科普与在线预约表单，内置全站滚动进场、视差与数字计数动效。</p>
+    <div class="card-actions">
+      <a class="btn-demo" href="/site-template-previews/clinic/">
+        <span>查看演示</span>
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</article>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>知序 · 官网模板演示库</span>
+      <span>样板内容、虚构品牌及配图仅用于视觉与交互演示</span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>明序公共（演示品牌）</title>
+<link>https://example.com/</link>
+<description>公共服务信息、办理事项与公开资料</description>
+<item><title>首页</title><link>https://example.com/</link><guid>https://example.com/</guid><pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate></item>
+<item><title>服务与办理事项</title><link>https://example.com/products.html</link><guid>https://example.com/products.html</guid><pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate></item>
+<item><title>职责与信息公开</title><link>https://example.com/expertise.html</link><guid>https://example.com/expertise.html</guid><pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate></item>
+<item><title>关于我们</title><link>https://example.com/about.html</link><guid>https://example.com/about.html</guid><pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate></item>
+<item><title>资质与标准</title><link>https://example.com/assurance.html</link><guid>https://example.com/assurance.html</guid><pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate></item>
+<item><title>合作与联系</title><link>https://example.com/contact.html</link><guid>https://example.com/contact.html</guid><pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate></item>
+<item><title>用户协议</title><link>https://example.com/terms.html</link><guid>https://example.com/terms.html</guid><pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate></item>
+<item><title>办事信息</title><link>https://example.com/offering-1.html</link><guid>https://example.com/offering-1.html</guid><pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate></item>
+<item><title>公共服务</title><link>https://example.com/offering-2.html</link><guid>https://example.com/offering-2.html</guid><pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate></item>
+<item><title>公开资料</title><link>https://example.com/offering-3.html</link><guid>https://example.com/offering-3.html</guid><pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate></item>
+<item><title>企业资料与问答</title><link>https://example.com/knowledge.html</link><guid>https://example.com/knowledge.html</guid><pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate></item>
+</channel></rss>

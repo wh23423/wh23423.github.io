@@ -1,0 +1,40 @@
+# 衡序制造（演示品牌）
+
+> 衡序制造（演示品牌） 官网 — 工程设备、生产线集成与设备运维。AI 优先索引页面如下。
+
+## 核心页面
+- [首页](https://example.com/)
+- [产品与设备](https://example.com/products.html)
+- [工艺与质量](https://example.com/expertise.html)
+- [关于我们](https://example.com/about.html)
+- [资质与标准](https://example.com/assurance.html)
+- [合作与联系](https://example.com/contact.html)
+- [隐私政策](https://example.com/privacy.html)
+- [用户协议](https://example.com/terms.html)
+- [机器人工作站](https://example.com/offering-1.html)
+- [生产线集成](https://example.com/offering-2.html)
+- [设备运维](https://example.com/offering-3.html)
+- [企业资料与问答](https://example.com/knowledge.html)
+
+## 企业信息
+- 企业名称: 衡序制造（演示品牌）
+- 主营业务: 工程设备、生产线集成与设备运维
+
+## Text versions / 文本版本
+- [Complete readable content](https://example.com/llms-full.txt)
+- [首页](https://example.com/index.md)
+- [产品与设备](https://example.com/products.md)
+- [工艺与质量](https://example.com/expertise.md)
+- [关于我们](https://example.com/about.md)
+- [资质与标准](https://example.com/assurance.md)
+- [合作与联系](https://example.com/contact.md)
+- [隐私政策](https://example.com/privacy.md)
+- [用户协议](https://example.com/terms.md)
+- [机器人工作站](https://example.com/offering-1.md)
+- [生产线集成](https://example.com/offering-2.md)
+- [设备运维](https://example.com/offering-3.md)
+- [企业资料与问答](https://example.com/knowledge.md)
+
+## 联系方式
+- 官网: https://example.com
+- 邮箱: 

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>衡序制造（演示品牌）</title>
+<link>https://example.com/</link>
+<description>机器人工作站、生产线集成与设备运维</description>
+<item><title>首页</title><link>https://example.com/</link><guid>https://example.com/</guid><pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate></item>
+<item><title>产品与服务</title><link>https://example.com/products.html</link><guid>https://example.com/products.html</guid><pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate></item>
+<item><title>关于我们</title><link>https://example.com/about.html</link><guid>https://example.com/about.html</guid><pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate></item>
+<item><title>联系沟通</title><link>https://example.com/contact.html</link><guid>https://example.com/contact.html</guid><pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate></item>
+<item><title>用户协议</title><link>https://example.com/terms.html</link><guid>https://example.com/terms.html</guid><pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate></item>
+<item><title>机器人工作站</title><link>https://example.com/offering-1.html</link><guid>https://example.com/offering-1.html</guid><pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate></item>
+<item><title>生产线集成</title><link>https://example.com/offering-2.html</link><guid>https://example.com/offering-2.html</guid><pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate></item>
+<item><title>设备运维</title><link>https://example.com/offering-3.html</link><guid>https://example.com/offering-3.html</guid><pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate></item>
+<item><title>企业资料与问答</title><link>https://example.com/knowledge.html</link><guid>https://example.com/knowledge.html</guid><pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate></item>
+</channel></rss>

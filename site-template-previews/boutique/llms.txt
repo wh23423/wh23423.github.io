@@ -1,0 +1,56 @@
+# 墨染 MORAN
+
+> 墨染 MORAN 官网 — 东方传统色彩当代女装与配饰设计、小批量定制与体验空间零售。AI 优先索引页面如下。
+
+## 核心页面
+- [首页](https://example.com/)
+- [系列](https://example.com/products.html)
+- [品牌故事](https://example.com/about.html)
+- [设计师](https://example.com/designer.html)
+- [新闻](https://example.com/news.html)
+- [联系](https://example.com/contact.html)
+- [隐私政策](https://example.com/privacy.html)
+- [用户协议](https://example.com/terms.html)
+- [2026 春夏「把古色，穿进今天」胶囊系列发布（演示）](https://example.com/news-1.html)
+- [植物染色实验室春季色彩档案开放预约（演示）](https://example.com/news-2.html)
+- [携手独立陶瓷工作室推出「器与衣」跨界展（演示）](https://example.com/news-3.html)
+- [《当代织物志》专访：如何让传统色不显厚重（演示）](https://example.com/news-4.html)
+- [墨染 2026 年度天然面料溯源与养护手册上线（演示）](https://example.com/news-5.html)
+- [绛红真丝斜裁连衣裙](https://example.com/offering-1.html)
+- [松花亚麻廓形西装外套](https://example.com/offering-2.html)
+- [黛青精纺羊绒针织衫](https://example.com/offering-3.html)
+- [绛红真丝缎面衬衫](https://example.com/offering-4.html)
+- [松花醋酸阔腿长裤](https://example.com/offering-5.html)
+- [黛青植物染真丝方巾](https://example.com/offering-6.html)
+- [企业资料与问答](https://example.com/knowledge.html)
+
+## 企业信息
+- 企业名称: 墨染 MORAN
+- 主营业务: 东方传统色彩当代女装与配饰设计、小批量定制与体验空间零售
+
+## Text versions / 文本版本
+- [Complete readable content](https://example.com/llms-full.txt)
+- [首页](https://example.com/index.md)
+- [系列](https://example.com/products.md)
+- [品牌故事](https://example.com/about.md)
+- [设计师](https://example.com/designer.md)
+- [新闻](https://example.com/news.md)
+- [联系](https://example.com/contact.md)
+- [隐私政策](https://example.com/privacy.md)
+- [用户协议](https://example.com/terms.md)
+- [2026 春夏「把古色，穿进今天」胶囊系列发布（演示）](https://example.com/news-1.md)
+- [植物染色实验室春季色彩档案开放预约（演示）](https://example.com/news-2.md)
+- [携手独立陶瓷工作室推出「器与衣」跨界展（演示）](https://example.com/news-3.md)
+- [《当代织物志》专访：如何让传统色不显厚重（演示）](https://example.com/news-4.md)
+- [墨染 2026 年度天然面料溯源与养护手册上线（演示）](https://example.com/news-5.md)
+- [绛红真丝斜裁连衣裙](https://example.com/offering-1.md)
+- [松花亚麻廓形西装外套](https://example.com/offering-2.md)
+- [黛青精纺羊绒针织衫](https://example.com/offering-3.md)
+- [绛红真丝缎面衬衫](https://example.com/offering-4.md)
+- [松花醋酸阔腿长裤](https://example.com/offering-5.md)
+- [黛青植物染真丝方巾](https://example.com/offering-6.md)
+- [企业资料与问答](https://example.com/knowledge.md)
+
+## 联系方式
+- 官网: https://example.com
+- 邮箱: studio@example.com

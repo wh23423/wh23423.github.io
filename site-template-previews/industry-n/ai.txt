@@ -1,0 +1,6 @@
+# ai.txt — content licensing
+
+Site: https://example.com
+AI training: allowed
+AI retrieval: allowed
+License: proprietary
