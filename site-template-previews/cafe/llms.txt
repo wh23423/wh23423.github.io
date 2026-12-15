@@ -1,0 +1,66 @@
+# 白涧烘焙 PALEGLEN ROASTERS
+
+> 白涧烘焙 PALEGLEN ROASTERS 官网 — 小批量现烘单一产地咖啡豆、经典意式拼配、定期订阅、手冲器皿与社区门店（样板演示）。AI 优先索引页面如下。
+
+## 核心页面
+- [首页](https://example.com/)
+- [咖啡豆与器皿](https://example.com/coffee.html)
+- [定期鲜烘订阅](https://example.com/subscriptions.html)
+- [门店空间](https://example.com/cafes.html)
+- [冲煮指南](https://example.com/brew-guides.html)
+- [礼品与礼盒](https://example.com/gifts.html)
+- [品牌故事与烘焙哲学](https://example.com/story.html)
+- [联系与加盟合作](https://example.com/contact.html)
+- [咖啡顾问与在线咨询](https://example.com/consult.html)
+- [常见问题](https://example.com/faq.html)
+- [隐私政策](https://example.com/privacy.html)
+- [服务条款](https://example.com/terms.html)
+- [云雾山谷 · 水洗](https://example.com/bean-cloudvale.html)
+- [松林浓缩 · 经典拼配](https://example.com/bean-pinewood.html)
+- [晨涧综合 · 日常拼配](https://example.com/bean-morning-glen.html)
+- [静夜无因 · 甘蔗水洗](https://example.com/bean-quiet-night.html)
+- [杭州 · 西湖烘焙旗舰店](https://example.com/cafe-westlake.html)
+- [上海 · 静安庭院店](https://example.com/cafe-jingan.html)
+- [手冲滤杯冲煮指南](https://example.com/brew-pour-over.html)
+- [居家意式浓缩指南](https://example.com/brew-espresso.html)
+- [低温冷萃冲煮指南](https://example.com/brew-cold-brew.html)
+- [云雾山谷 · 水洗](https://example.com/offering-1.html)
+- [松林浓缩 · 经典拼配](https://example.com/offering-2.html)
+- [白涧居家鲜烘订阅](https://example.com/offering-3.html)
+- [企业资料与问答](https://example.com/knowledge.html)
+
+## 企业信息
+- 企业名称: 白涧烘焙 PALEGLEN ROASTERS
+- 主营业务: 小批量现烘单一产地咖啡豆、经典意式拼配、定期订阅、手冲器皿与社区门店（样板演示）
+
+## Text versions / 文本版本
+- [Complete readable content](https://example.com/llms-full.txt)
+- [首页](https://example.com/index.md)
+- [咖啡豆与器皿](https://example.com/coffee.md)
+- [定期鲜烘订阅](https://example.com/subscriptions.md)
+- [门店空间](https://example.com/cafes.md)
+- [冲煮指南](https://example.com/brew-guides.md)
+- [礼品与礼盒](https://example.com/gifts.md)
+- [品牌故事与烘焙哲学](https://example.com/story.md)
+- [联系与加盟合作](https://example.com/contact.md)
+- [咖啡顾问与在线咨询](https://example.com/consult.md)
+- [常见问题](https://example.com/faq.md)
+- [隐私政策](https://example.com/privacy.md)
+- [服务条款](https://example.com/terms.md)
+- [云雾山谷 · 水洗](https://example.com/bean-cloudvale.md)
+- [松林浓缩 · 经典拼配](https://example.com/bean-pinewood.md)
+- [晨涧综合 · 日常拼配](https://example.com/bean-morning-glen.md)
+- [静夜无因 · 甘蔗水洗](https://example.com/bean-quiet-night.md)
+- [杭州 · 西湖烘焙旗舰店](https://example.com/cafe-westlake.md)
+- [上海 · 静安庭院店](https://example.com/cafe-jingan.md)
+- [手冲滤杯冲煮指南](https://example.com/brew-pour-over.md)
+- [居家意式浓缩指南](https://example.com/brew-espresso.md)
+- [低温冷萃冲煮指南](https://example.com/brew-cold-brew.md)
+- [云雾山谷 · 水洗](https://example.com/offering-1.md)
+- [松林浓缩 · 经典拼配](https://example.com/offering-2.md)
+- [白涧居家鲜烘订阅](https://example.com/offering-3.md)
+- [企业资料与问答](https://example.com/knowledge.md)
+
+## 联系方式
+- 官网: https://example.com
+- 邮箱: hello@paleglen-roasters.example
