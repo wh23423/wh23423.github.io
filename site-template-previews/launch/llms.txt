@@ -1,0 +1,62 @@
+# 朗屿科技 LANGYU
+
+> 朗屿科技 LANGYU 官网 — 极简工业设计个人计算终端、旗舰声学耳机、无感健康穿戴与桌面能源生态（样板演示）。AI 优先索引页面如下。
+
+## 核心页面
+- [首页](https://example.com/)
+- [全系产品](https://example.com/lineup.html)
+- [机型对比](https://example.com/compare.html)
+- [配件生态](https://example.com/accessories.html)
+- [工艺手记](https://example.com/stories.html)
+- [服务支持](https://example.com/support.html)
+- [设计理念](https://example.com/about.html)
+- [购买咨询](https://example.com/consult.html)
+- [常见问题](https://example.com/faq.html)
+- [隐私政策](https://example.com/privacy.html)
+- [使用条款](https://example.com/terms.html)
+- [屿书 YUSHU 16 Pro](https://example.com/product-yushu.html)
+- [声澜 SHENGLAN H1](https://example.com/product-shenglan.html)
+- [环衡 HUANHENG R1](https://example.com/product-huanheng.html)
+- [澄坞 CHENGWU D1](https://example.com/product-chengwu.html)
+- [在全消声室里，我们如何消除了 8kHz 腔体驻波](https://example.com/story-1.html)
+- [一块 100% 再生铝的 120 道精密 CNC 旅程](https://example.com/story-2.html)
+- [24 dB 静音均热架构：薄机身里的持续性能释放](https://example.com/story-3.html)
+- [告别一次性塑膜：全系 100% 零塑料纤维包装](https://example.com/story-4.html)
+- [以旧换新与回收](https://example.com/offering-1.html)
+- [企业批量采购](https://example.com/offering-2.html)
+- [延保与上门服务](https://example.com/offering-3.html)
+- [企业资料与问答](https://example.com/knowledge.html)
+
+## 企业信息
+- 企业名称: 朗屿科技 LANGYU
+- 主营业务: 极简工业设计个人计算终端、旗舰声学耳机、无感健康穿戴与桌面能源生态（样板演示）
+
+## Text versions / 文本版本
+- [Complete readable content](https://example.com/llms-full.txt)
+- [首页](https://example.com/index.md)
+- [全系产品](https://example.com/lineup.md)
+- [机型对比](https://example.com/compare.md)
+- [配件生态](https://example.com/accessories.md)
+- [工艺手记](https://example.com/stories.md)
+- [服务支持](https://example.com/support.md)
+- [设计理念](https://example.com/about.md)
+- [购买咨询](https://example.com/consult.md)
+- [常见问题](https://example.com/faq.md)
+- [隐私政策](https://example.com/privacy.md)
+- [使用条款](https://example.com/terms.md)
+- [屿书 YUSHU 16 Pro](https://example.com/product-yushu.md)
+- [声澜 SHENGLAN H1](https://example.com/product-shenglan.md)
+- [环衡 HUANHENG R1](https://example.com/product-huanheng.md)
+- [澄坞 CHENGWU D1](https://example.com/product-chengwu.md)
+- [在全消声室里，我们如何消除了 8kHz 腔体驻波](https://example.com/story-1.md)
+- [一块 100% 再生铝的 120 道精密 CNC 旅程](https://example.com/story-2.md)
+- [24 dB 静音均热架构：薄机身里的持续性能释放](https://example.com/story-3.md)
+- [告别一次性塑膜：全系 100% 零塑料纤维包装](https://example.com/story-4.md)
+- [以旧换新与回收](https://example.com/offering-1.md)
+- [企业批量采购](https://example.com/offering-2.md)
+- [延保与上门服务](https://example.com/offering-3.md)
+- [企业资料与问答](https://example.com/knowledge.md)
+
+## 联系方式
+- 官网: https://example.com
+- 邮箱: hello@langyu-devices.example

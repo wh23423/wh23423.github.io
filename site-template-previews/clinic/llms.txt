@@ -1,0 +1,80 @@
+# 暖禾口腔
+
+> 暖禾口腔 官网 — 社区口腔检查、洁牙护理、修复治疗、正畸种植评估与儿童口腔照护。AI 优先索引页面如下。
+
+## 核心页面
+- [首页](https://example.com/)
+- [服务项目](https://example.com/products.html)
+- [医生团队](https://example.com/doctors.html)
+- [健康科普](https://example.com/health.html)
+- [关于我们](https://example.com/about.html)
+- [招商加盟](https://example.com/partner.html)
+- [在线预约](https://example.com/appointment.html)
+- [联系我们](https://example.com/contact.html)
+- [常见问题](https://example.com/faq.html)
+- [隐私政策](https://example.com/privacy.html)
+- [用户协议](https://example.com/terms.html)
+- [为什么建议每半年做一次口腔检查与洁牙？](https://example.com/health-1.html)
+- [孩子几岁适合做涂氟和窝沟封闭？家长实用指南](https://example.com/health-2.html)
+- [树脂补牙后需要注意什么？饮食与敏感期说明](https://example.com/health-3.html)
+- [牙线、牙缝刷和水牙线怎么选？日常清洁对比](https://example.com/health-4.html)
+- [喝咖啡和茶容易牙黄？温和减少色素沉积的方法](https://example.com/health-5.html)
+- [戴隐形矫治器期间如何做好口腔清洁？](https://example.com/health-6.html)
+- [宝宝抗拒刷牙怎么办？四个温和引导小方法](https://example.com/health-7.html)
+- [睡前吃甜食和夜奶对牙齿的影响与清洁建议](https://example.com/health-8.html)
+- [口腔检查与拍片](https://example.com/offering-1.html)
+- [牙周基础评估](https://example.com/offering-2.html)
+- [超声波洁牙](https://example.com/offering-3.html)
+- [喷砂抛光护理](https://example.com/offering-4.html)
+- [树脂补牙](https://example.com/offering-5.html)
+- [根管治疗](https://example.com/offering-6.html)
+- [全瓷嵌体修复](https://example.com/offering-7.html)
+- [隐形矫正咨询](https://example.com/offering-8.html)
+- [青少年正畸评估](https://example.com/offering-9.html)
+- [种植评估](https://example.com/offering-10.html)
+- [儿童涂氟护理](https://example.com/offering-11.html)
+- [儿童窝沟封闭](https://example.com/offering-12.html)
+- [企业资料与问答](https://example.com/knowledge.html)
+
+## 企业信息
+- 企业名称: 暖禾口腔
+- 主营业务: 社区口腔检查、洁牙护理、修复治疗、正畸种植评估与儿童口腔照护
+
+## Text versions / 文本版本
+- [Complete readable content](https://example.com/llms-full.txt)
+- [首页](https://example.com/index.md)
+- [服务项目](https://example.com/products.md)
+- [医生团队](https://example.com/doctors.md)
+- [健康科普](https://example.com/health.md)
+- [关于我们](https://example.com/about.md)
+- [招商加盟](https://example.com/partner.md)
+- [在线预约](https://example.com/appointment.md)
+- [联系我们](https://example.com/contact.md)
+- [常见问题](https://example.com/faq.md)
+- [隐私政策](https://example.com/privacy.md)
+- [用户协议](https://example.com/terms.md)
+- [为什么建议每半年做一次口腔检查与洁牙？](https://example.com/health-1.md)
+- [孩子几岁适合做涂氟和窝沟封闭？家长实用指南](https://example.com/health-2.md)
+- [树脂补牙后需要注意什么？饮食与敏感期说明](https://example.com/health-3.md)
+- [牙线、牙缝刷和水牙线怎么选？日常清洁对比](https://example.com/health-4.md)
+- [喝咖啡和茶容易牙黄？温和减少色素沉积的方法](https://example.com/health-5.md)
+- [戴隐形矫治器期间如何做好口腔清洁？](https://example.com/health-6.md)
+- [宝宝抗拒刷牙怎么办？四个温和引导小方法](https://example.com/health-7.md)
+- [睡前吃甜食和夜奶对牙齿的影响与清洁建议](https://example.com/health-8.md)
+- [口腔检查与拍片](https://example.com/offering-1.md)
+- [牙周基础评估](https://example.com/offering-2.md)
+- [超声波洁牙](https://example.com/offering-3.md)
+- [喷砂抛光护理](https://example.com/offering-4.md)
+- [树脂补牙](https://example.com/offering-5.md)
+- [根管治疗](https://example.com/offering-6.md)
+- [全瓷嵌体修复](https://example.com/offering-7.md)
+- [隐形矫正咨询](https://example.com/offering-8.md)
+- [青少年正畸评估](https://example.com/offering-9.md)
+- [种植评估](https://example.com/offering-10.md)
+- [儿童涂氟护理](https://example.com/offering-11.md)
+- [儿童窝沟封闭](https://example.com/offering-12.md)
+- [企业资料与问答](https://example.com/knowledge.md)
+
+## 联系方式
+- 官网: https://example.com
+- 邮箱: care@warmhe-demo.example

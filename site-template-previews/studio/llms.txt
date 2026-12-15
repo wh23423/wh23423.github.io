@@ -1,0 +1,62 @@
+# 叙界策略 XUJIE
+
+> 叙界策略 XUJIE 官网 — 独立品类设计与品牌战略咨询、视觉识别系统与数字官网体验（样板演示）。AI 优先索引页面如下。
+
+## 核心页面
+- [首页](https://example.com/)
+- [方法论](https://example.com/approach.html)
+- [旗舰项目](https://example.com/program.html)
+- [案例](https://example.com/work.html)
+- [观点](https://example.com/ideas.html)
+- [联系我们](https://example.com/contact.html)
+- [常见问题](https://example.com/faq.html)
+- [隐私政策](https://example.com/privacy.html)
+- [用户协议](https://example.com/terms.html)
+- [青屿植研 QINGYU Botanics](https://example.com/case-1.html)
+- [沧澜文旅 CANGLAN Culture](https://example.com/case-2.html)
+- [山屿茶集 SHANYU Tea](https://example.com/case-3.html)
+- [星衡财管 XINGHENG Wealth](https://example.com/case-4.html)
+- [曜声科技 YAOSHENG Audio](https://example.com/case-5.html)
+- [简衡医疗 JIANHENG Med](https://example.com/case-6.html)
+- [为什么大多数“品牌升级”只换了皮，没换掉增长天花板](https://example.com/idea-1.html)
+- [品类设计的五条底层律：先定义问题，再定义自己](https://example.com/idea-2.html)
+- [战略写完之后呢？让组织把一句话变成每天的动作](https://example.com/idea-3.html)
+- [别在同质化参数里内卷：如何找到你的独特生态位](https://example.com/idea-4.html)
+- [品类与战略叙事](https://example.com/offering-1.html)
+- [品牌识别与设计系统](https://example.com/offering-2.html)
+- [数字官网与 AI 时代内容架构](https://example.com/offering-3.html)
+- [企业资料与问答](https://example.com/knowledge.html)
+
+## 企业信息
+- 企业名称: 叙界策略 XUJIE
+- 主营业务: 独立品类设计与品牌战略咨询、视觉识别系统与数字官网体验（样板演示）
+
+## Text versions / 文本版本
+- [Complete readable content](https://example.com/llms-full.txt)
+- [首页](https://example.com/index.md)
+- [方法论](https://example.com/approach.md)
+- [旗舰项目](https://example.com/program.md)
+- [案例](https://example.com/work.md)
+- [观点](https://example.com/ideas.md)
+- [联系我们](https://example.com/contact.md)
+- [常见问题](https://example.com/faq.md)
+- [隐私政策](https://example.com/privacy.md)
+- [用户协议](https://example.com/terms.md)
+- [青屿植研 QINGYU Botanics](https://example.com/case-1.md)
+- [沧澜文旅 CANGLAN Culture](https://example.com/case-2.md)
+- [山屿茶集 SHANYU Tea](https://example.com/case-3.md)
+- [星衡财管 XINGHENG Wealth](https://example.com/case-4.md)
+- [曜声科技 YAOSHENG Audio](https://example.com/case-5.md)
+- [简衡医疗 JIANHENG Med](https://example.com/case-6.md)
+- [为什么大多数“品牌升级”只换了皮，没换掉增长天花板](https://example.com/idea-1.md)
+- [品类设计的五条底层律：先定义问题，再定义自己](https://example.com/idea-2.md)
+- [战略写完之后呢？让组织把一句话变成每天的动作](https://example.com/idea-3.md)
+- [别在同质化参数里内卷：如何找到你的独特生态位](https://example.com/idea-4.md)
+- [品类与战略叙事](https://example.com/offering-1.md)
+- [品牌识别与设计系统](https://example.com/offering-2.md)
+- [数字官网与 AI 时代内容架构](https://example.com/offering-3.md)
+- [企业资料与问答](https://example.com/knowledge.md)
+
+## 联系方式
+- 官网: https://example.com
+- 邮箱: hello@xujie-studio.example

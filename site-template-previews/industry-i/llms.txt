@@ -1,0 +1,40 @@
+# 星图数字（演示品牌）
+
+> 星图数字（演示品牌） 官网 — 企业软件、知识搜索与业务协作。AI 优先索引页面如下。
+
+## 核心页面
+- [首页](https://example.com/)
+- [软件与解决方案](https://example.com/products.html)
+- [部署与数据安全](https://example.com/expertise.html)
+- [关于我们](https://example.com/about.html)
+- [资质与标准](https://example.com/assurance.html)
+- [合作与联系](https://example.com/contact.html)
+- [隐私政策](https://example.com/privacy.html)
+- [用户协议](https://example.com/terms.html)
+- [知识搜索](https://example.com/offering-1.html)
+- [流程编排](https://example.com/offering-2.html)
+- [内容分析](https://example.com/offering-3.html)
+- [企业资料与问答](https://example.com/knowledge.html)
+
+## 企业信息
+- 企业名称: 星图数字（演示品牌）
+- 主营业务: 企业软件、知识搜索与业务协作
+
+## Text versions / 文本版本
+- [Complete readable content](https://example.com/llms-full.txt)
+- [首页](https://example.com/index.md)
+- [软件与解决方案](https://example.com/products.md)
+- [部署与数据安全](https://example.com/expertise.md)
+- [关于我们](https://example.com/about.md)
+- [资质与标准](https://example.com/assurance.md)
+- [合作与联系](https://example.com/contact.md)
+- [隐私政策](https://example.com/privacy.md)
+- [用户协议](https://example.com/terms.md)
+- [知识搜索](https://example.com/offering-1.md)
+- [流程编排](https://example.com/offering-2.md)
+- [内容分析](https://example.com/offering-3.md)
+- [企业资料与问答](https://example.com/knowledge.md)
+
+## 联系方式
+- 官网: https://example.com
+- 邮箱: 
