@@ -135,7 +135,7 @@ A=(e,k,v)=>e&&e.setAttribute(k,v),G=(e,k)=>e&&e.getAttribute(k)||"",E=(e,k)=>G(e
 F=(a,f)=>a.forEach(f),T=(ls,t,k)=>F(ls,x=>{const o=x===t;L(x,IA,o);k&&A(x,k,o+"")}),O=(e,ev,fn,op)=>e.addEventListener(ev,fn,op),
 B=matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",K="cf_demo_bag_v1",
 mb=C("menu-btn"),md=C("drawer");
-if(mb&&md){const sm=o=>{A(mb,AE,o+"");md.hidden=!o;L(md,"is-open",o)};mb.onclick=()=>sm(md.hidden);O(D,"keydown",e=>e.key==="Escape"&&!md.hidden&&(sm(false),mb.focus()));F(QA("a",md),a=>a.onclick=()=>sm(false))}
+if(mb&&md){const df=()=>QA("a,button",md),sm=o=>{o=!!o;A(mb,AE,o+"");md.hidden=!o;L(md,"is-open",o);o&&df()[0]?.focus()};mb.onclick=()=>sm(md.hidden);O(D,"keydown",e=>{if(md.hidden)return;const k=e.key;if(k==="Escape")sm(0),mb.focus();else if(k==="Tab"){const ls=df(),n=ls.length,a=D.activeElement,s=e.shiftKey;if(n&&(s?a===ls[0]||!md.contains(a):a===ls[n-1]||!md.contains(a)))e.preventDefault(),ls[s?n-1:0].focus()}});F(QA("a",md),a=>a.onclick=()=>sm(0))}
 const hd=C("header");
 if(hd){let t=0;const sh=()=>{t=0;L(hd,"is-compact",pageYOffset>80)};O(window,"scroll",()=>!t&&(t=1,requestAnimationFrame(sh)),{passive:true});sh()}
 F(CA("hero"),h=>{
@@ -170,7 +170,7 @@ F(CA("opt-group",pd),g=>{const k=E(g,"opt-group"),bs=CA("opt-val",g);F(bs,b=>b.o
 const sw=C("sub-wizard");
 if(sw){
 const ss={t:"花果明亮单品",f:"每 2 周配送",b:2},sp3=C("sub-price",sw),sm3=C("sub-summary",sw),sb3=C("sub-add",sw);
-const sy3=()=>{const tot=Math.round((ss.t.includes("单品")?118:98)*ss.b*(ss.b>=3?.8:.85));sp3&&(sp3.textContent="¥"+tot);sm3&&(sm3.textContent=`${ss.t} · ${ss.f} · 每次 ${ss.b} 袋（免邮）`);sb3&&(A(sb3,P+"name","订阅："+ss.t),A(sb3,P+"weight",ss.b+"袋/"+ss.f),A(sb3,P+"grind","整豆"),A(sb3,P+"price",tot))};
+const sy3=()=>{const tot=Math.round((ss.t.includes("单品")?118:98)*ss.b*(ss.b>=3?.8:.85));sp3&&(sp3.textContent="¥"+tot);sm3&&(sm3.textContent=`${ss.t} · ${ss.f} · 每次 ${ss.b} 袋（免\u2060邮）`);sb3&&(A(sb3,P+"name","订阅："+ss.t),A(sb3,P+"weight",ss.b+"袋/"+ss.f),A(sb3,P+"grind","整豆"),A(sb3,P+"price",tot))};
 F(CA("sub-group",sw),g=>{const k=E(g,"sub-group"),bs=CA("sub-val",g);F(bs,b=>b.onclick=()=>{T(bs,b,AP);const v=E(b,"sub-val");k==="bags"?ss.b=+v||1:k==="taste"?ss.t=v:ss.f=v;sy3()})});sy3();
 }
 const co=C("cart-open"),cd=C("cart-drawer"),cb=C("cart-backdrop"),cc=C("cart-close"),cl=C("cart-list"),ce2=C("cart-empty"),cf=C("cart-foot"),cs2=C("cart-subtotal"),cn=C("cart-count"),ts=C("toast");let tm2=0;

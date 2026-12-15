@@ -30,6 +30,6 @@ WHOLESALE & PARTNERSHIP
 
 - 合作邮箱: hello@paleglen-roasters.example
 
-- 工坊地址: 杭州市西湖区南山路 00 号院（演示地址）
+- 工坊地址: 杭州市西湖区云涧路 00 号院（演示地址）
 
 - 服务时间: 周一至周五 09:00 – 18:00
